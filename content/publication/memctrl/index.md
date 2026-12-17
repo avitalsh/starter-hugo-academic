@@ -6,9 +6,12 @@ authors:
 - admin
 - Florian Tramèr
 - Reza Shokri
-# author_notes:
-# - "Equal contribution"
-# - "Equal contribution"
+author_notes:
+- 
+- 
+- "Equal contribution"
+- "Equal contribution"
+- "Equal contribution"
 date: "2026-12-10T00:00:00Z"
 doi: ""
 
